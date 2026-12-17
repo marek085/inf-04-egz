@@ -2,6 +2,26 @@
 import { useState } from 'react'
 import './App.css'
 
+/****************************************************
+nazwa klasy: App
+pola:
+    tytul -> przechowuje tytuł filmu
+    rodzaj -> przechowuje wybrany rodzaj filmu
+
+metody:
+    dodaj(e) -> nie zwraca wartości, obsługuje
+                wysłanie formularza i wyświetla
+                dane filmu w konsoli
+
+informacje:
+    Komponent umożliwia wpisanie tytułu filmu,
+    wybranie jego rodzaju oraz dodanie danych
+    poprzez formularz.
+
+autor:
+    <marek>
+****************************************************/
+
 function App() {
   const [tytul, setTytul] = useState('')
   const [rodzaj, setRodzaj] = useState('')
